@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T07:47:41.211Z",
+  "generated_at": "2026-12-11T07:29:34.460Z",
   "properties": [
     {
       "external_id": "homegate_4003491726",
@@ -5016,13 +5016,13 @@
       "external_id": "widematte_nesselnbach_1_1",
       "category": "homedeluxe",
       "entry_type": "listing",
-      "source": "Neubauprojekte.ch",
-      "source_listing_id": "1d57fa28-27a3-4d53-b86b-7864f0db3aa8",
-      "source_url": "https://www.neubauprojekte.ch/listing/kaufen/aargau/nesselnbach/moderne-4-5-zimmer-eigentumswohnung-mit-grossem-privatgarten/",
+      "source": "ImmoScout24 / PREMIUM HOMES / Widematte",
+      "source_listing_id": "4003687443",
+      "source_url": "https://www.immoscout24.ch/kaufen/4003687443",
       "project_url": "https://widematte.ch/",
       "project_name": "Widematte",
       "title": "Widematte 1.1 – 4.5-Zimmer-Neubauwohnung",
-      "description": "Einheit 1.1, 108 m², Bezug 2027. Privater Garten. Gesamtpaket CHF 1’220’000 inklusive zwei Tiefgaragenplätzen und Keller. Die Aufteilung in reinen Wohnungspreis und Parkplatzpreis ist nicht veröffentlicht; beide Teilpreise bleiben unbekannt. Verfügbarkeit und Einheiten am 02.10.2026 auf widematte.ch geprüft; Preis und Einschluss der Parkplätze im verlinkten Detailinserat (publiziert 22.09.2026). Frühere Homegate-Inserate sind zurückgezogen; die offizielle Projektseite führt diese Einheit weiterhin als verfügbar. Projektadresse Niederwilerstrasse 1a/b/c; genaue Hausnummer der Einheit nicht bestätigt.",
+      "description": "Am 11.12.2026 direktes Inserat 4003687443 und widematte.ch geprüft. Zuordnung zur bestehenden Einheit 1.1 über Geschoss (EG), Nettowohnfläche (108 m²) und Projektstruktur; keine neue Dublette. 4.5 Zimmer, geplanter Bezug 2027 laut offizieller Projektseite. Parkplatzkosten geschätzt: CHF 90'000 insgesamt für 2 TG-Plätze (ausdrückliche Nutzerannahme). CHF 1'170'000 Wohnung + CHF 90'000 = CHF 1'260'000 geschätzter Gesamtpreis. Kein bestätigter Paketpreis; genaue Parkplatzpreise und Kaufpflicht vor Reservation klären. Projekt bietet pro Wohnung zwei TG-Plätze separat; unbekannte Pflichtkosten nicht als CHF 0 behandelt. Angegeben ist Nettowohnfläche, Inserats-Kopffläche enthält Bruttoflächen. Exakte Einheitenkoordinaten und Fahrzeiten nicht neu verifiziert.",
       "address": "Niederwilerstrasse",
       "zip": "5524",
       "city": "Nesselnbach",
@@ -5032,11 +5032,11 @@
       "coordinate_precision": null,
       "rooms": 4.5,
       "living_area_m2": 108,
-      "purchase_price_chf": null,
+      "purchase_price_chf": 1170000,
       "mandatory_parking_price_chf": null,
-      "total_price_chf": 1220000,
+      "total_price_chf": 1260000,
       "year_built": 2027,
-      "availability": "Bezug 2027; verfügbar laut offizieller Projektseite am 02.10.2026",
+      "availability": "Verfügbar laut Projektseite am 11.12.2026; geplanter Bezug 2027",
       "floor": "EG",
       "developer": "Gratwohl Immobilien GmbH",
       "marketer": "Premium Homes",
@@ -5047,7 +5047,7 @@
       "drive_minutes_wohlen": null,
       "drive_minutes_othmarsingen": null,
       "ai_rating": null,
-      "ai_summary": "4.5 Zimmer, 108 m², Bezug 2027; CHF 1’220’000 inklusive zwei Tiefgaragenplätzen.",
+      "ai_summary": "Am 11.12.2026 direktes Inserat 4003687443 und widematte.ch geprüft. Zuordnung zur bestehenden Einheit 1.1 über Geschoss (EG), Nettowohnfläche (108 m²) und Projektstruktur; keine neue Dublette. 4.5 Zimmer, geplanter Bezug 2027 laut offizieller Projektseite. Parkplatzkosten geschätzt: CHF 90'000 insgesamt für 2 TG-Plätze (ausdrückliche Nutzerannahme). CHF 1'170'000 Wohnung + CHF 90'000 = CHF 1'260'000 geschätzter Gesamtpreis. Kein bestätigter Paketpreis; genaue Parkplatzpreise und Kaufpflicht vor Reservation klären. Projekt bietet pro Wohnung zwei TG-Plätze separat; unbekannte Pflichtkosten nicht als CHF 0 behandelt. Angegeben ist Nettowohnfläche, Inserats-Kopffläche enthält Bruttoflächen. Exakte Einheitenkoordinaten und Fahrzeiten nicht neu verifiziert.",
       "ai_recommendation_reason": "Erfüllt die HomeDeluxe-Regeln anhand des bestätigten Gesamtpreises, der Zimmerzahl und des Bezugsjahres.",
       "advantages": [
         "Bezug 2027",
@@ -5056,24 +5056,25 @@
         "Privater Garten"
       ],
       "disadvantages": [
-        "Reiner Wohnungspreis und Parkplatzanteil nicht separat veröffentlicht",
-        "Exakte Koordinaten und verifizierte Fahrzeiten fehlen",
-        "Homegate-Inserate zurückgezogen; Verfügbarkeit laut offizieller Projektseite"
+        "Parkplatzkosten geschätzt: CHF 90'000 insgesamt für 2 TG-Plätze (ausdrückliche Nutzerannahme). CHF 1'170'000 Wohnung + CHF 90'000 = CHF 1'260'000 geschätzter Gesamtpreis. Kein bestätigter Paketpreis; genaue Parkplatzpreise und Kaufpflicht vor Reservation klären.",
+        "Zuordnung zum Portalangebot über Geschoss und Nettofläche; Einheitenbezeichnung vor Reservation bestätigen lassen.",
+        "Keine neu verifizierten Fahrzeiten oder exakten Einheitenkoordinaten."
       ],
       "discovered_at": "2026-10-02T07:16:54Z",
-      "last_seen_at": "2026-10-02T07:16:54Z"
+      "last_seen_at": "2026-12-11T07:29:07.990Z",
+      "listing_url": "https://www.immoscout24.ch/kaufen/4003687443"
     },
     {
       "external_id": "widematte_nesselnbach_1_2",
       "category": "homedeluxe",
       "entry_type": "listing",
-      "source": "Neubauprojekte.ch",
-      "source_listing_id": "ec4cb46e-a61e-49c8-93b0-9ed912187fc9",
-      "source_url": "https://www.neubauprojekte.ch/listing/kaufen/aargau/nesselnbach/moderne-4-5-zimmer-eigentumswohnung-in-naturnaher-lage/",
+      "source": "ImmoScout24 / PREMIUM HOMES / Widematte",
+      "source_listing_id": "4003687564",
+      "source_url": "https://www.immoscout24.ch/kaufen/4003687564",
       "project_url": "https://widematte.ch/",
       "project_name": "Widematte",
       "title": "Widematte 1.2 – 4.5-Zimmer-Neubauwohnung",
-      "description": "Einheit 1.2, 108 m², Bezug 2027. Balkon. Gesamtpaket CHF 1’120’000 inklusive zwei Tiefgaragenplätzen und Keller. Die Aufteilung in reinen Wohnungspreis und Parkplatzpreis ist nicht veröffentlicht; beide Teilpreise bleiben unbekannt. Verfügbarkeit und Einheiten am 02.10.2026 auf widematte.ch geprüft; Preis und Einschluss der Parkplätze im verlinkten Detailinserat (publiziert 22.09.2026). Frühere Homegate-Inserate sind zurückgezogen; die offizielle Projektseite führt diese Einheit weiterhin als verfügbar. Projektadresse Niederwilerstrasse 1a/b/c; genaue Hausnummer der Einheit nicht bestätigt.",
+      "description": "Am 11.12.2026 direktes Inserat 4003687564 und widematte.ch geprüft. Zuordnung zur bestehenden Einheit 1.2 über Geschoss (1. OG), Nettowohnfläche (108 m²) und Projektstruktur; keine neue Dublette. 4.5 Zimmer, geplanter Bezug 2027 laut offizieller Projektseite. Parkplatzkosten geschätzt: CHF 90'000 insgesamt für 2 TG-Plätze (ausdrückliche Nutzerannahme). CHF 1'070'000 Wohnung + CHF 90'000 = CHF 1'160'000 geschätzter Gesamtpreis. Kein bestätigter Paketpreis; genaue Parkplatzpreise und Kaufpflicht vor Reservation klären. Projekt bietet pro Wohnung zwei TG-Plätze separat; unbekannte Pflichtkosten nicht als CHF 0 behandelt. Angegeben ist Nettowohnfläche, Inserats-Kopffläche enthält Bruttoflächen. Exakte Einheitenkoordinaten und Fahrzeiten nicht neu verifiziert.",
       "address": "Niederwilerstrasse",
       "zip": "5524",
       "city": "Nesselnbach",
@@ -5083,12 +5084,12 @@
       "coordinate_precision": null,
       "rooms": 4.5,
       "living_area_m2": 108,
-      "purchase_price_chf": null,
+      "purchase_price_chf": 1070000,
       "mandatory_parking_price_chf": null,
-      "total_price_chf": 1120000,
+      "total_price_chf": 1160000,
       "year_built": 2027,
-      "availability": "Bezug 2027; verfügbar laut offizieller Projektseite am 02.10.2026",
-      "floor": "1",
+      "availability": "Verfügbar laut Projektseite am 11.12.2026; geplanter Bezug 2027",
+      "floor": "1. OG",
       "developer": "Gratwohl Immobilien GmbH",
       "marketer": "Premium Homes",
       "project_status": "Neubau; Bezug 2027",
@@ -5098,7 +5099,7 @@
       "drive_minutes_wohlen": null,
       "drive_minutes_othmarsingen": null,
       "ai_rating": null,
-      "ai_summary": "4.5 Zimmer, 108 m², Bezug 2027; CHF 1’120’000 inklusive zwei Tiefgaragenplätzen.",
+      "ai_summary": "Am 11.12.2026 direktes Inserat 4003687564 und widematte.ch geprüft. Zuordnung zur bestehenden Einheit 1.2 über Geschoss (1. OG), Nettowohnfläche (108 m²) und Projektstruktur; keine neue Dublette. 4.5 Zimmer, geplanter Bezug 2027 laut offizieller Projektseite. Parkplatzkosten geschätzt: CHF 90'000 insgesamt für 2 TG-Plätze (ausdrückliche Nutzerannahme). CHF 1'070'000 Wohnung + CHF 90'000 = CHF 1'160'000 geschätzter Gesamtpreis. Kein bestätigter Paketpreis; genaue Parkplatzpreise und Kaufpflicht vor Reservation klären. Projekt bietet pro Wohnung zwei TG-Plätze separat; unbekannte Pflichtkosten nicht als CHF 0 behandelt. Angegeben ist Nettowohnfläche, Inserats-Kopffläche enthält Bruttoflächen. Exakte Einheitenkoordinaten und Fahrzeiten nicht neu verifiziert.",
       "ai_recommendation_reason": "Erfüllt die HomeDeluxe-Regeln anhand des bestätigten Gesamtpreises, der Zimmerzahl und des Bezugsjahres.",
       "advantages": [
         "Bezug 2027",
@@ -5107,24 +5108,25 @@
         "Balkon"
       ],
       "disadvantages": [
-        "Reiner Wohnungspreis und Parkplatzanteil nicht separat veröffentlicht",
-        "Exakte Koordinaten und verifizierte Fahrzeiten fehlen",
-        "Homegate-Inserate zurückgezogen; Verfügbarkeit laut offizieller Projektseite"
+        "Parkplatzkosten geschätzt: CHF 90'000 insgesamt für 2 TG-Plätze (ausdrückliche Nutzerannahme). CHF 1'070'000 Wohnung + CHF 90'000 = CHF 1'160'000 geschätzter Gesamtpreis. Kein bestätigter Paketpreis; genaue Parkplatzpreise und Kaufpflicht vor Reservation klären.",
+        "Zuordnung zum Portalangebot über Geschoss und Nettofläche; Einheitenbezeichnung vor Reservation bestätigen lassen.",
+        "Keine neu verifizierten Fahrzeiten oder exakten Einheitenkoordinaten."
       ],
       "discovered_at": "2026-10-02T07:16:54Z",
-      "last_seen_at": "2026-10-02T07:16:54Z"
+      "last_seen_at": "2026-12-11T07:29:07.990Z",
+      "listing_url": "https://www.immoscout24.ch/kaufen/4003687564"
     },
     {
       "external_id": "widematte_nesselnbach_1_3",
       "category": "homedeluxe",
       "entry_type": "listing",
-      "source": "Neubauprojekte.ch",
-      "source_listing_id": "3cc9ac70-358d-4b1b-8d4d-2106c0f3b3b5",
-      "source_url": "https://www.neubauprojekte.ch/listing/kaufen/aargau/nesselnbach/ihr-wohnglueck-im-gruenen-moderne-4-5-zimmer-wohnung/",
+      "source": "ImmoScout24 / PREMIUM HOMES / Widematte",
+      "source_listing_id": "4003687563",
+      "source_url": "https://www.immoscout24.ch/kaufen/4003687563",
       "project_url": "https://widematte.ch/",
       "project_name": "Widematte",
       "title": "Widematte 1.3 – 4.5-Zimmer-Neubauwohnung",
-      "description": "Einheit 1.3, 108 m², Bezug 2027. Dachgeschoss mit 38 m² Estrich. Gesamtpaket CHF 1’140’000 inklusive zwei Tiefgaragenplätzen und Keller. Die Aufteilung in reinen Wohnungspreis und Parkplatzpreis ist nicht veröffentlicht; beide Teilpreise bleiben unbekannt. Verfügbarkeit und Einheiten am 02.10.2026 auf widematte.ch geprüft; Preis und Einschluss der Parkplätze im verlinkten Detailinserat (publiziert 22.09.2026). Frühere Homegate-Inserate sind zurückgezogen; die offizielle Projektseite führt diese Einheit weiterhin als verfügbar. Projektadresse Niederwilerstrasse 1a/b/c; genaue Hausnummer der Einheit nicht bestätigt.",
+      "description": "Am 11.12.2026 direktes Inserat 4003687563 und widematte.ch geprüft. Zuordnung zur bestehenden Einheit 1.3 über Geschoss (2. OG), Nettowohnfläche (108 m²) und Projektstruktur; keine neue Dublette. 4.5 Zimmer, geplanter Bezug 2027 laut offizieller Projektseite. Parkplatzkosten geschätzt: CHF 90'000 insgesamt für 2 TG-Plätze (ausdrückliche Nutzerannahme). CHF 1'090'000 Wohnung + CHF 90'000 = CHF 1'180'000 geschätzter Gesamtpreis. Kein bestätigter Paketpreis; genaue Parkplatzpreise und Kaufpflicht vor Reservation klären. Projekt bietet pro Wohnung zwei TG-Plätze separat; unbekannte Pflichtkosten nicht als CHF 0 behandelt. Angegeben ist Nettowohnfläche, Inserats-Kopffläche enthält Bruttoflächen. Exakte Einheitenkoordinaten und Fahrzeiten nicht neu verifiziert.",
       "address": "Niederwilerstrasse",
       "zip": "5524",
       "city": "Nesselnbach",
@@ -5134,12 +5136,12 @@
       "coordinate_precision": null,
       "rooms": 4.5,
       "living_area_m2": 108,
-      "purchase_price_chf": null,
+      "purchase_price_chf": 1090000,
       "mandatory_parking_price_chf": null,
-      "total_price_chf": 1140000,
+      "total_price_chf": 1180000,
       "year_built": 2027,
-      "availability": "Bezug 2027; verfügbar laut offizieller Projektseite am 02.10.2026",
-      "floor": "2",
+      "availability": "Verfügbar laut Projektseite am 11.12.2026; geplanter Bezug 2027",
+      "floor": "2. OG",
       "developer": "Gratwohl Immobilien GmbH",
       "marketer": "Premium Homes",
       "project_status": "Neubau; Bezug 2027",
@@ -5149,7 +5151,7 @@
       "drive_minutes_wohlen": null,
       "drive_minutes_othmarsingen": null,
       "ai_rating": null,
-      "ai_summary": "4.5 Zimmer, 108 m², Bezug 2027; CHF 1’140’000 inklusive zwei Tiefgaragenplätzen.",
+      "ai_summary": "Am 11.12.2026 direktes Inserat 4003687563 und widematte.ch geprüft. Zuordnung zur bestehenden Einheit 1.3 über Geschoss (2. OG), Nettowohnfläche (108 m²) und Projektstruktur; keine neue Dublette. 4.5 Zimmer, geplanter Bezug 2027 laut offizieller Projektseite. Parkplatzkosten geschätzt: CHF 90'000 insgesamt für 2 TG-Plätze (ausdrückliche Nutzerannahme). CHF 1'090'000 Wohnung + CHF 90'000 = CHF 1'180'000 geschätzter Gesamtpreis. Kein bestätigter Paketpreis; genaue Parkplatzpreise und Kaufpflicht vor Reservation klären. Projekt bietet pro Wohnung zwei TG-Plätze separat; unbekannte Pflichtkosten nicht als CHF 0 behandelt. Angegeben ist Nettowohnfläche, Inserats-Kopffläche enthält Bruttoflächen. Exakte Einheitenkoordinaten und Fahrzeiten nicht neu verifiziert.",
       "ai_recommendation_reason": "Erfüllt die HomeDeluxe-Regeln anhand des bestätigten Gesamtpreises, der Zimmerzahl und des Bezugsjahres.",
       "advantages": [
         "Bezug 2027",
@@ -5158,24 +5160,25 @@
         "Dachgeschoss mit 38 m² Estrich"
       ],
       "disadvantages": [
-        "Reiner Wohnungspreis und Parkplatzanteil nicht separat veröffentlicht",
-        "Exakte Koordinaten und verifizierte Fahrzeiten fehlen",
-        "Homegate-Inserate zurückgezogen; Verfügbarkeit laut offizieller Projektseite"
+        "Parkplatzkosten geschätzt: CHF 90'000 insgesamt für 2 TG-Plätze (ausdrückliche Nutzerannahme). CHF 1'090'000 Wohnung + CHF 90'000 = CHF 1'180'000 geschätzter Gesamtpreis. Kein bestätigter Paketpreis; genaue Parkplatzpreise und Kaufpflicht vor Reservation klären.",
+        "Zuordnung zum Portalangebot über Geschoss und Nettofläche; Einheitenbezeichnung vor Reservation bestätigen lassen.",
+        "Keine neu verifizierten Fahrzeiten oder exakten Einheitenkoordinaten."
       ],
       "discovered_at": "2026-10-02T07:16:54Z",
-      "last_seen_at": "2026-10-02T07:16:54Z"
+      "last_seen_at": "2026-12-11T07:29:07.990Z",
+      "listing_url": "https://www.immoscout24.ch/kaufen/4003687563"
     },
     {
       "external_id": "widematte_nesselnbach_3_1",
       "category": "homedeluxe",
       "entry_type": "listing",
-      "source": "Erstbezug.ch",
-      "source_listing_id": "2038476f-d8de-48ec-9ba9-b61b0a694543",
-      "source_url": "https://www.erstbezug.ch/immobilie/wohnung/kaufen/nesselnbach/neubau-moderne-4-5-zimmer-eigentumswohnung-mit-privatem-gartenparadies/",
+      "source": "ImmoScout24 / PREMIUM HOMES / Widematte",
+      "source_listing_id": "4003687445",
+      "source_url": "https://www.immoscout24.ch/kaufen/4003687445",
       "project_url": "https://widematte.ch/",
       "project_name": "Widematte",
       "title": "Widematte 3.1 – 4.5-Zimmer-Neubauwohnung",
-      "description": "Einheit 3.1, 115 m², Bezug 2027. Privater Garten. Gesamtpaket CHF 1’330’000 inklusive zwei Tiefgaragenplätzen und Keller. Die Aufteilung in reinen Wohnungspreis und Parkplatzpreis ist nicht veröffentlicht; beide Teilpreise bleiben unbekannt. Verfügbarkeit und Einheiten am 02.10.2026 auf widematte.ch geprüft; Preis und Einschluss der Parkplätze im verlinkten Detailinserat (publiziert 22.09.2026). Frühere Homegate-Inserate sind zurückgezogen; die offizielle Projektseite führt diese Einheit weiterhin als verfügbar. Projektadresse Niederwilerstrasse 1a/b/c; genaue Hausnummer der Einheit nicht bestätigt.",
+      "description": "Am 11.12.2026 direktes Inserat 4003687445 und widematte.ch geprüft. Zuordnung zur bestehenden Einheit 3.1 über Geschoss (EG), Nettowohnfläche (115 m²) und Projektstruktur; keine neue Dublette. 4.5 Zimmer, geplanter Bezug 2027 laut offizieller Projektseite. Parkplatzkosten geschätzt: CHF 90'000 insgesamt für 2 TG-Plätze (ausdrückliche Nutzerannahme). CHF 1'280'000 Wohnung + CHF 90'000 = CHF 1'370'000 geschätzter Gesamtpreis. Kein bestätigter Paketpreis; genaue Parkplatzpreise und Kaufpflicht vor Reservation klären. Projekt bietet pro Wohnung zwei TG-Plätze separat; unbekannte Pflichtkosten nicht als CHF 0 behandelt. Angegeben ist Nettowohnfläche, Inserats-Kopffläche enthält Bruttoflächen. Exakte Einheitenkoordinaten und Fahrzeiten nicht neu verifiziert.",
       "address": "Niederwilerstrasse",
       "zip": "5524",
       "city": "Nesselnbach",
@@ -5185,11 +5188,11 @@
       "coordinate_precision": null,
       "rooms": 4.5,
       "living_area_m2": 115,
-      "purchase_price_chf": null,
+      "purchase_price_chf": 1280000,
       "mandatory_parking_price_chf": null,
-      "total_price_chf": 1330000,
+      "total_price_chf": 1370000,
       "year_built": 2027,
-      "availability": "Bezug 2027; verfügbar laut offizieller Projektseite am 02.10.2026",
+      "availability": "Verfügbar laut Projektseite am 11.12.2026; geplanter Bezug 2027",
       "floor": "EG",
       "developer": "Gratwohl Immobilien GmbH",
       "marketer": "Premium Homes",
@@ -5200,7 +5203,7 @@
       "drive_minutes_wohlen": null,
       "drive_minutes_othmarsingen": null,
       "ai_rating": null,
-      "ai_summary": "4.5 Zimmer, 115 m², Bezug 2027; CHF 1’330’000 inklusive zwei Tiefgaragenplätzen.",
+      "ai_summary": "Am 11.12.2026 direktes Inserat 4003687445 und widematte.ch geprüft. Zuordnung zur bestehenden Einheit 3.1 über Geschoss (EG), Nettowohnfläche (115 m²) und Projektstruktur; keine neue Dublette. 4.5 Zimmer, geplanter Bezug 2027 laut offizieller Projektseite. Parkplatzkosten geschätzt: CHF 90'000 insgesamt für 2 TG-Plätze (ausdrückliche Nutzerannahme). CHF 1'280'000 Wohnung + CHF 90'000 = CHF 1'370'000 geschätzter Gesamtpreis. Kein bestätigter Paketpreis; genaue Parkplatzpreise und Kaufpflicht vor Reservation klären. Projekt bietet pro Wohnung zwei TG-Plätze separat; unbekannte Pflichtkosten nicht als CHF 0 behandelt. Angegeben ist Nettowohnfläche, Inserats-Kopffläche enthält Bruttoflächen. Exakte Einheitenkoordinaten und Fahrzeiten nicht neu verifiziert.",
       "ai_recommendation_reason": "Erfüllt die HomeDeluxe-Regeln anhand des bestätigten Gesamtpreises, der Zimmerzahl und des Bezugsjahres.",
       "advantages": [
         "Bezug 2027",
@@ -5209,24 +5212,25 @@
         "Privater Garten"
       ],
       "disadvantages": [
-        "Reiner Wohnungspreis und Parkplatzanteil nicht separat veröffentlicht",
-        "Exakte Koordinaten und verifizierte Fahrzeiten fehlen",
-        "Homegate-Inserate zurückgezogen; Verfügbarkeit laut offizieller Projektseite"
+        "Parkplatzkosten geschätzt: CHF 90'000 insgesamt für 2 TG-Plätze (ausdrückliche Nutzerannahme). CHF 1'280'000 Wohnung + CHF 90'000 = CHF 1'370'000 geschätzter Gesamtpreis. Kein bestätigter Paketpreis; genaue Parkplatzpreise und Kaufpflicht vor Reservation klären.",
+        "Zuordnung zum Portalangebot über Geschoss und Nettofläche; Einheitenbezeichnung vor Reservation bestätigen lassen.",
+        "Keine neu verifizierten Fahrzeiten oder exakten Einheitenkoordinaten."
       ],
       "discovered_at": "2026-10-02T07:16:54Z",
-      "last_seen_at": "2026-10-02T07:16:54Z"
+      "last_seen_at": "2026-12-11T07:29:07.990Z",
+      "listing_url": "https://www.immoscout24.ch/kaufen/4003687445"
     },
     {
       "external_id": "widematte_nesselnbach_3_2",
       "category": "homedeluxe",
       "entry_type": "listing",
-      "source": "Neubauprojekte.ch",
-      "source_listing_id": "1d6a0f43-4737-486b-aeae-2de0b9ebda3b",
-      "source_url": "https://www.neubauprojekte.ch/listing/kaufen/aargau/nesselnbach/moderne-4-5-zimmer-eigentumswohnung-mit-blick-ins-gruene/",
+      "source": "ImmoScout24 / PREMIUM HOMES / Widematte",
+      "source_listing_id": "4003687565",
+      "source_url": "https://www.immoscout24.ch/kaufen/4003687565",
       "project_url": "https://widematte.ch/",
       "project_name": "Widematte",
       "title": "Widematte 3.2 – 4.5-Zimmer-Neubauwohnung",
-      "description": "Einheit 3.2, 115 m², Bezug 2027. Balkon. Gesamtpaket CHF 1’210’000 inklusive zwei Tiefgaragenplätzen und Keller. Die Aufteilung in reinen Wohnungspreis und Parkplatzpreis ist nicht veröffentlicht; beide Teilpreise bleiben unbekannt. Verfügbarkeit und Einheiten am 02.10.2026 auf widematte.ch geprüft; Preis und Einschluss der Parkplätze im verlinkten Detailinserat (publiziert 22.09.2026). Frühere Homegate-Inserate sind zurückgezogen; die offizielle Projektseite führt diese Einheit weiterhin als verfügbar. Projektadresse Niederwilerstrasse 1a/b/c; genaue Hausnummer der Einheit nicht bestätigt.",
+      "description": "Am 11.12.2026 direktes Inserat 4003687565 und widematte.ch geprüft. Zuordnung zur bestehenden Einheit 3.2 über Geschoss (1. OG), Nettowohnfläche (115 m²) und Projektstruktur; keine neue Dublette. 4.5 Zimmer, geplanter Bezug 2027 laut offizieller Projektseite. Parkplatzkosten geschätzt: CHF 90'000 insgesamt für 2 TG-Plätze (ausdrückliche Nutzerannahme). CHF 1'160'000 Wohnung + CHF 90'000 = CHF 1'250'000 geschätzter Gesamtpreis. Kein bestätigter Paketpreis; genaue Parkplatzpreise und Kaufpflicht vor Reservation klären. Projekt bietet pro Wohnung zwei TG-Plätze separat; unbekannte Pflichtkosten nicht als CHF 0 behandelt. Angegeben ist Nettowohnfläche, Inserats-Kopffläche enthält Bruttoflächen. Exakte Einheitenkoordinaten und Fahrzeiten nicht neu verifiziert.",
       "address": "Niederwilerstrasse",
       "zip": "5524",
       "city": "Nesselnbach",
@@ -5236,12 +5240,12 @@
       "coordinate_precision": null,
       "rooms": 4.5,
       "living_area_m2": 115,
-      "purchase_price_chf": null,
+      "purchase_price_chf": 1160000,
       "mandatory_parking_price_chf": null,
-      "total_price_chf": 1210000,
+      "total_price_chf": 1250000,
       "year_built": 2027,
-      "availability": "Bezug 2027; verfügbar laut offizieller Projektseite am 02.10.2026",
-      "floor": "1",
+      "availability": "Verfügbar laut Projektseite am 11.12.2026; geplanter Bezug 2027",
+      "floor": "1. OG",
       "developer": "Gratwohl Immobilien GmbH",
       "marketer": "Premium Homes",
       "project_status": "Neubau; Bezug 2027",
@@ -5251,7 +5255,7 @@
       "drive_minutes_wohlen": null,
       "drive_minutes_othmarsingen": null,
       "ai_rating": null,
-      "ai_summary": "4.5 Zimmer, 115 m², Bezug 2027; CHF 1’210’000 inklusive zwei Tiefgaragenplätzen.",
+      "ai_summary": "Am 11.12.2026 direktes Inserat 4003687565 und widematte.ch geprüft. Zuordnung zur bestehenden Einheit 3.2 über Geschoss (1. OG), Nettowohnfläche (115 m²) und Projektstruktur; keine neue Dublette. 4.5 Zimmer, geplanter Bezug 2027 laut offizieller Projektseite. Parkplatzkosten geschätzt: CHF 90'000 insgesamt für 2 TG-Plätze (ausdrückliche Nutzerannahme). CHF 1'160'000 Wohnung + CHF 90'000 = CHF 1'250'000 geschätzter Gesamtpreis. Kein bestätigter Paketpreis; genaue Parkplatzpreise und Kaufpflicht vor Reservation klären. Projekt bietet pro Wohnung zwei TG-Plätze separat; unbekannte Pflichtkosten nicht als CHF 0 behandelt. Angegeben ist Nettowohnfläche, Inserats-Kopffläche enthält Bruttoflächen. Exakte Einheitenkoordinaten und Fahrzeiten nicht neu verifiziert.",
       "ai_recommendation_reason": "Erfüllt die HomeDeluxe-Regeln anhand des bestätigten Gesamtpreises, der Zimmerzahl und des Bezugsjahres.",
       "advantages": [
         "Bezug 2027",
@@ -5260,24 +5264,25 @@
         "Balkon"
       ],
       "disadvantages": [
-        "Reiner Wohnungspreis und Parkplatzanteil nicht separat veröffentlicht",
-        "Exakte Koordinaten und verifizierte Fahrzeiten fehlen",
-        "Homegate-Inserate zurückgezogen; Verfügbarkeit laut offizieller Projektseite"
+        "Parkplatzkosten geschätzt: CHF 90'000 insgesamt für 2 TG-Plätze (ausdrückliche Nutzerannahme). CHF 1'160'000 Wohnung + CHF 90'000 = CHF 1'250'000 geschätzter Gesamtpreis. Kein bestätigter Paketpreis; genaue Parkplatzpreise und Kaufpflicht vor Reservation klären.",
+        "Zuordnung zum Portalangebot über Geschoss und Nettofläche; Einheitenbezeichnung vor Reservation bestätigen lassen.",
+        "Keine neu verifizierten Fahrzeiten oder exakten Einheitenkoordinaten."
       ],
       "discovered_at": "2026-10-02T07:16:54Z",
-      "last_seen_at": "2026-10-02T07:16:54Z"
+      "last_seen_at": "2026-12-11T07:29:07.990Z",
+      "listing_url": "https://www.immoscout24.ch/kaufen/4003687565"
     },
     {
       "external_id": "widematte_nesselnbach_3_3",
       "category": "homedeluxe",
       "entry_type": "listing",
-      "source": "Neubauprojekte.ch",
-      "source_listing_id": "c7f2c4b4-52b3-4f11-beb9-a64168206123",
-      "source_url": "https://www.neubauprojekte.ch/listing/kaufen/aargau/nesselnbach/moderne-4-5-zimmer-eigentumswohnung-in-idyllischer-lage/",
+      "source": "ImmoScout24 / PREMIUM HOMES / Widematte",
+      "source_listing_id": "4003687442",
+      "source_url": "https://www.immoscout24.ch/kaufen/4003687442",
       "project_url": "https://widematte.ch/",
       "project_name": "Widematte",
       "title": "Widematte 3.3 – 4.5-Zimmer-Neubauwohnung",
-      "description": "Einheit 3.3, 113 m², Bezug 2027. Dachgeschoss mit 46 m² Estrich. Gesamtpaket CHF 1’235’000 inklusive zwei Tiefgaragenplätzen und Keller. Die Aufteilung in reinen Wohnungspreis und Parkplatzpreis ist nicht veröffentlicht; beide Teilpreise bleiben unbekannt. Verfügbarkeit und Einheiten am 02.10.2026 auf widematte.ch geprüft; Preis und Einschluss der Parkplätze im verlinkten Detailinserat (publiziert 22.09.2026). Frühere Homegate-Inserate sind zurückgezogen; die offizielle Projektseite führt diese Einheit weiterhin als verfügbar. Projektadresse Niederwilerstrasse 1a/b/c; genaue Hausnummer der Einheit nicht bestätigt.",
+      "description": "Am 11.12.2026 direktes Inserat 4003687442 und widematte.ch geprüft. Zuordnung zur bestehenden Einheit 3.3 über Geschoss (2. OG), Nettowohnfläche (113 m²) und Projektstruktur; keine neue Dublette. 4.5 Zimmer, geplanter Bezug 2027 laut offizieller Projektseite. Parkplatzkosten geschätzt: CHF 90'000 insgesamt für 2 TG-Plätze (ausdrückliche Nutzerannahme). CHF 1'185'000 Wohnung + CHF 90'000 = CHF 1'275'000 geschätzter Gesamtpreis. Kein bestätigter Paketpreis; genaue Parkplatzpreise und Kaufpflicht vor Reservation klären. Projekt bietet pro Wohnung zwei TG-Plätze separat; unbekannte Pflichtkosten nicht als CHF 0 behandelt. Angegeben ist Nettowohnfläche, Inserats-Kopffläche enthält Bruttoflächen. Exakte Einheitenkoordinaten und Fahrzeiten nicht neu verifiziert.",
       "address": "Niederwilerstrasse",
       "zip": "5524",
       "city": "Nesselnbach",
@@ -5287,12 +5292,12 @@
       "coordinate_precision": null,
       "rooms": 4.5,
       "living_area_m2": 113,
-      "purchase_price_chf": null,
+      "purchase_price_chf": 1185000,
       "mandatory_parking_price_chf": null,
-      "total_price_chf": 1235000,
+      "total_price_chf": 1275000,
       "year_built": 2027,
-      "availability": "Bezug 2027; verfügbar laut offizieller Projektseite am 02.10.2026",
-      "floor": "2",
+      "availability": "Verfügbar laut Projektseite am 11.12.2026; geplanter Bezug 2027",
+      "floor": "2. OG",
       "developer": "Gratwohl Immobilien GmbH",
       "marketer": "Premium Homes",
       "project_status": "Neubau; Bezug 2027",
@@ -5302,7 +5307,7 @@
       "drive_minutes_wohlen": null,
       "drive_minutes_othmarsingen": null,
       "ai_rating": null,
-      "ai_summary": "4.5 Zimmer, 113 m², Bezug 2027; CHF 1’235’000 inklusive zwei Tiefgaragenplätzen.",
+      "ai_summary": "Am 11.12.2026 direktes Inserat 4003687442 und widematte.ch geprüft. Zuordnung zur bestehenden Einheit 3.3 über Geschoss (2. OG), Nettowohnfläche (113 m²) und Projektstruktur; keine neue Dublette. 4.5 Zimmer, geplanter Bezug 2027 laut offizieller Projektseite. Parkplatzkosten geschätzt: CHF 90'000 insgesamt für 2 TG-Plätze (ausdrückliche Nutzerannahme). CHF 1'185'000 Wohnung + CHF 90'000 = CHF 1'275'000 geschätzter Gesamtpreis. Kein bestätigter Paketpreis; genaue Parkplatzpreise und Kaufpflicht vor Reservation klären. Projekt bietet pro Wohnung zwei TG-Plätze separat; unbekannte Pflichtkosten nicht als CHF 0 behandelt. Angegeben ist Nettowohnfläche, Inserats-Kopffläche enthält Bruttoflächen. Exakte Einheitenkoordinaten und Fahrzeiten nicht neu verifiziert.",
       "ai_recommendation_reason": "Erfüllt die HomeDeluxe-Regeln anhand des bestätigten Gesamtpreises, der Zimmerzahl und des Bezugsjahres.",
       "advantages": [
         "Bezug 2027",
@@ -5311,12 +5316,13 @@
         "Dachgeschoss mit 46 m² Estrich"
       ],
       "disadvantages": [
-        "Reiner Wohnungspreis und Parkplatzanteil nicht separat veröffentlicht",
-        "Exakte Koordinaten und verifizierte Fahrzeiten fehlen",
-        "Homegate-Inserate zurückgezogen; Verfügbarkeit laut offizieller Projektseite"
+        "Parkplatzkosten geschätzt: CHF 90'000 insgesamt für 2 TG-Plätze (ausdrückliche Nutzerannahme). CHF 1'185'000 Wohnung + CHF 90'000 = CHF 1'275'000 geschätzter Gesamtpreis. Kein bestätigter Paketpreis; genaue Parkplatzpreise und Kaufpflicht vor Reservation klären.",
+        "Zuordnung zum Portalangebot über Geschoss und Nettofläche; Einheitenbezeichnung vor Reservation bestätigen lassen.",
+        "Keine neu verifizierten Fahrzeiten oder exakten Einheitenkoordinaten."
       ],
       "discovered_at": "2026-10-02T07:16:54Z",
-      "last_seen_at": "2026-10-02T07:16:54Z"
+      "last_seen_at": "2026-12-11T07:29:07.990Z",
+      "listing_url": "https://www.immoscout24.ch/kaufen/4003687442"
     },
     {
       "external_id": "homegate_nesselnbach_wiesengrundweg13",
@@ -9420,9 +9426,9 @@
       "purchase_price_chf": 1250000,
       "mandatory_parking_price_chf": null,
       "total_price_chf": 1330000,
-      "availability": "Verfügbar laut Projektseite; geplanter Bezug Frühling 2028 (3. Etappe, Häuser A–D)",
-      "description": "Am 08.12.2026 auf offizieller Angebotsseite als verfügbar geführt; Einheitenplan D001 direkt geprüft. 4.5 Zimmer, 135 m², Geschoss EG. Wohnungspreis CHF 1'250'000. Planpreis mit 2 PP: CHF 1'250'000 + 2 × CHF 40'000 = CHF 1'330'000; konkrete Zuordnung/Verfügbarkeit und Kaufpflicht der beiden Plätze offen. Öffentlicher Parkplatzpreis CHF 40'000 pro Platz bei Walde; zwei Plätze sind Nutzerplanung. Geplanter Bezug Frühling 2028 (3. Etappe, Häuser A–D); year_built bezeichnet hier das geplante Bezugsjahr, nicht ein bestätigtes Errichtungsjahr. Bau-/Bezugsjahrfeld 2025 in älteren Portalangeboten nicht als Fertigstellung übernommen. Disporäume werden zusätzlich angeboten, keine Pflichtzuordnung zu dieser Einheit öffentlich belegt; vor Kauf klären. Keine genaue Hausnummer, verifizierten Koordinaten oder Fahrzeiten übernommen.",
-      "ai_summary": "Am 08.12.2026 auf offizieller Angebotsseite als verfügbar geführt; Einheitenplan D001 direkt geprüft. 4.5 Zimmer, 135 m², Geschoss EG. Wohnungspreis CHF 1'250'000. Planpreis mit 2 PP: CHF 1'250'000 + 2 × CHF 40'000 = CHF 1'330'000; konkrete Zuordnung/Verfügbarkeit und Kaufpflicht der beiden Plätze offen. Öffentlicher Parkplatzpreis CHF 40'000 pro Platz bei Walde; zwei Plätze sind Nutzerplanung. Geplanter Bezug Frühling 2028 (3. Etappe, Häuser A–D); year_built bezeichnet hier das geplante Bezugsjahr, nicht ein bestätigtes Errichtungsjahr. Bau-/Bezugsjahrfeld 2025 in älteren Portalangeboten nicht als Fertigstellung übernommen. Disporäume werden zusätzlich angeboten, keine Pflichtzuordnung zu dieser Einheit öffentlich belegt; vor Kauf klären. Keine genaue Hausnummer, verifizierten Koordinaten oder Fahrzeiten übernommen.",
+      "availability": "Reserviert laut offizieller Projektseite am 11.12.2026; geplanter Bezug Frühling 2028",
+      "description": "Am 08.12.2026 auf offizieller Angebotsseite als verfügbar geführt; Einheitenplan D001 direkt geprüft. 4.5 Zimmer, 135 m², Geschoss EG. Wohnungspreis CHF 1'250'000. Planpreis mit 2 PP: CHF 1'250'000 + 2 × CHF 40'000 = CHF 1'330'000; konkrete Zuordnung/Verfügbarkeit und Kaufpflicht der beiden Plätze offen. Öffentlicher Parkplatzpreis CHF 40'000 pro Platz bei Walde; zwei Plätze sind Nutzerplanung. Geplanter Bezug Frühling 2028 (3. Etappe, Häuser A–D); year_built bezeichnet hier das geplante Bezugsjahr, nicht ein bestätigtes Errichtungsjahr. Bau-/Bezugsjahrfeld 2025 in älteren Portalangeboten nicht als Fertigstellung übernommen. Disporäume werden zusätzlich angeboten, keine Pflichtzuordnung zu dieser Einheit öffentlich belegt; vor Kauf klären. Keine genaue Hausnummer, verifizierten Koordinaten oder Fahrzeiten übernommen.\nUpdate 11.12.2026: Einheit D001 auf offizieller Projektseite als reserviert markiert; kein frei verfügbares Angebot.",
+      "ai_summary": "Am 08.12.2026 auf offizieller Angebotsseite als verfügbar geführt; Einheitenplan D001 direkt geprüft. 4.5 Zimmer, 135 m², Geschoss EG. Wohnungspreis CHF 1'250'000. Planpreis mit 2 PP: CHF 1'250'000 + 2 × CHF 40'000 = CHF 1'330'000; konkrete Zuordnung/Verfügbarkeit und Kaufpflicht der beiden Plätze offen. Öffentlicher Parkplatzpreis CHF 40'000 pro Platz bei Walde; zwei Plätze sind Nutzerplanung. Geplanter Bezug Frühling 2028 (3. Etappe, Häuser A–D); year_built bezeichnet hier das geplante Bezugsjahr, nicht ein bestätigtes Errichtungsjahr. Bau-/Bezugsjahrfeld 2025 in älteren Portalangeboten nicht als Fertigstellung übernommen. Disporäume werden zusätzlich angeboten, keine Pflichtzuordnung zu dieser Einheit öffentlich belegt; vor Kauf klären. Keine genaue Hausnummer, verifizierten Koordinaten oder Fahrzeiten übernommen.\nUpdate 11.12.2026: Einheit D001 auf offizieller Projektseite als reserviert markiert; kein frei verfügbares Angebot.",
       "advantages": [
         "Einheitenplan öffentlich verfügbar",
         "Photovoltaik laut Projektbeschreibung"
@@ -9431,7 +9437,8 @@
         "Planpreis mit 2 PP: CHF 1'250'000 + 2 × CHF 40'000 = CHF 1'330'000; konkrete Zuordnung/Verfügbarkeit und Kaufpflicht der beiden Plätze offen.",
         "Disporäume separat angeboten, Kaufpflicht/Zuweisung nicht öffentlich belegt; vor Reservation prüfen.",
         "Budgetreserve CHF 70'000 gegenüber HomeDeluxe-Obergrenze.",
-        "Pläne teilweise Stand Januar 2024: Änderungen vorbehalten; keine exakten Koordinaten oder verifizierten Fahrzeiten."
+        "Pläne teilweise Stand Januar 2024: Änderungen vorbehalten; keine exakten Koordinaten oder verifizierten Fahrzeiten.",
+        "Update 11.12.2026: Einheit D001 auf offizieller Projektseite als reserviert markiert; kein frei verfügbares Angebot."
       ],
       "minergie": null,
       "latitude": null,
@@ -9440,7 +9447,7 @@
       "drive_minutes_wohlen": null,
       "drive_minutes_othmarsingen": null,
       "discovered_at": "2026-12-08T07:44:49.436Z",
-      "last_seen_at": "2026-12-08T07:44:49.436Z"
+      "last_seen_at": "2026-12-11T07:29:07.990Z"
     },
     {
       "external_id": "schlossberg_bellikon_d102",
@@ -9617,6 +9624,56 @@
       "drive_minutes_othmarsingen": null,
       "discovered_at": "2026-12-08T07:44:49.436Z",
       "last_seen_at": "2026-12-08T07:44:49.436Z"
+    },
+    {
+      "zip": "5436",
+      "city": "Würenlos",
+      "floor": "1",
+      "rooms": 4.5,
+      "title": "4.5-Zimmer-Neubauwohnung 1. OG",
+      "canton": "AG",
+      "source": "ImmoScout24",
+      "address": "Schulstrasse 20",
+      "category": "homedeluxe",
+      "latitude": null,
+      "marketer": null,
+      "minergie": true,
+      "ai_rating": 8.7,
+      "developer": null,
+      "longitude": null,
+      "advantages": [
+        "120 m²",
+        "Neubau 2027",
+        "Minergie-Bauweise",
+        "Preisreserve"
+      ],
+      "ai_summary": "Direktinserat 4003041927 am 11.12.2026 geprüft: Schulstrasse 20, Würenlos, 4.5 Zimmer, 120 m², 1. OG, Baujahr 2027 und Verfügbarkeit 01.09.2027. Inserat nennt Wohnung 1.1 / 1.2, keine separate zweite Karte ohne geprüfte Einheitenzuweisung erzeugt. Parkplatzkosten geschätzt: CHF 90'000 insgesamt für 2 PP gemäss ausdrücklicher Nutzerannahme; Zuordnung, Verfügbarkeit und Kaufpflicht offen. Wohnung CHF 1'200'000 + CHF 90'000 = CHF 1'290'000 geschätzter Gesamtpreis, kein bestätigter Paketpreis.",
+      "entry_type": "listing",
+      "source_url": "https://www.immoscout24.ch/kaufen/4003041927",
+      "year_built": 2027,
+      "description": "Direktinserat 4003041927 am 11.12.2026 geprüft: Schulstrasse 20, Würenlos, 4.5 Zimmer, 120 m², 1. OG, Baujahr 2027 und Verfügbarkeit 01.09.2027. Inserat nennt Wohnung 1.1 / 1.2, keine separate zweite Karte ohne geprüfte Einheitenzuweisung erzeugt. Parkplatzkosten geschätzt: CHF 90'000 insgesamt für 2 PP gemäss ausdrücklicher Nutzerannahme; Zuordnung, Verfügbarkeit und Kaufpflicht offen. Wohnung CHF 1'200'000 + CHF 90'000 = CHF 1'290'000 geschätzter Gesamtpreis, kein bestätigter Paketpreis.",
+      "external_id": "immoscout24-4003041927",
+      "project_url": null,
+      "availability": "1. September 2027",
+      "last_seen_at": "2026-12-11T07:29:07.990Z",
+      "project_name": null,
+      "disadvantages": [
+        "Parkplatzkosten geschätzt: CHF 90'000 insgesamt für 2 PP gemäss ausdrücklicher Nutzerannahme; Zuordnung, Verfügbarkeit und Kaufpflicht offen. Wohnung CHF 1'200'000 + CHF 90'000 = CHF 1'290'000 geschätzter Gesamtpreis, kein bestätigter Paketpreis.",
+        "Inserat nennt 1.1 / 1.2 zusammen; konkrete Einheit bestätigen lassen.",
+        "Keine verifizierten Fahrzeiten oder exakten Koordinaten."
+      ],
+      "discovered_at": "2026-08-28T14:53:59.11+00:00",
+      "building_right": false,
+      "living_area_m2": 120,
+      "project_status": null,
+      "total_price_chf": 1290000,
+      "source_listing_id": "4003041927",
+      "purchase_price_chf": 1200000,
+      "drive_minutes_wohlen": null,
+      "ai_recommendation_reason": "Sehr gute Fläche und Preisreserve; Würenlos liegt sinnvoll im Nordwest-/Limmattalraum.",
+      "drive_minutes_duebendorf": null,
+      "drive_minutes_othmarsingen": null,
+      "mandatory_parking_price_chf": null
     }
   ],
   "pipeline_projects": []
