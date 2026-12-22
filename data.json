@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T07:35:00Z",
+  "generated_at": "2026-12-22T07:21:39Z",
   "properties": [
     {
       "external_id": "homegate_4003491726",
@@ -5347,13 +5347,13 @@
       "external_id": "homegate_nesselnbach_wiesengrundweg13",
       "category": "maxmio",
       "entry_type": "listing",
-      "source": "Homegate",
-      "source_listing_id": "4003376989",
-      "source_url": "https://www.homegate.ch/kaufen/4003376989",
+      "source": "Homegate / Immoleo GmbH",
+      "source_listing_id": "4003706031",
+      "source_url": "https://www.homegate.ch/kaufen/4003706031",
       "project_url": null,
       "project_name": null,
       "title": "4.5-Zimmer-Attikawohnung mit grossem Balkon",
-      "description": "4.5-Zimmer-Attikawohnung, 118 m², Baujahr 2018, Renovation 2023. Ein Einstellhallenplatz ist ausdrücklich optional; dessen Preis ist nicht veröffentlicht. Reiner Wohnungspreis CHF 885'000. Direkte Quelle und Sachangaben am 02.10.2026 erneut geprüft. Bestehende Objektidentität beibehalten.",
+      "description": "Am 22.12.2026 über Direktinserat 4003706031 / Anbieterreferenz NBWE3 geprüft: Wiesengrundweg 13, 5524 Nesselnbach (Gemeinde Niederwil AG), 4.5 Zimmer, 118 m², 2. OG. Öffentliches Baujahr 2018; Renovation 2023 ist nicht das Baujahr. Wohnungspreis CHF 885'000, Bezug nach Vereinbarung. Parkplatzkosten geschätzt: CHF 90'000 insgesamt für 2 PP gemäss Nutzerannahme. Wohnung CHF 885'000 + CHF 90'000 = CHF 975'000 geschätzter Gesamtpreis. Parkplatzpreise, Zuordnung, Verfügbarkeit und Kaufpflicht sind öffentlich nicht geklärt; kein bestätigter Paketpreis.",
       "address": "Wiesengrundweg 13",
       "zip": "5524",
       "city": "Nesselnbach",
@@ -5363,13 +5363,13 @@
       "rooms": 4.5,
       "living_area_m2": 118,
       "purchase_price_chf": 885000,
-      "mandatory_parking_price_chf": 0,
-      "total_price_chf": 885000,
+      "mandatory_parking_price_chf": null,
+      "total_price_chf": 975000,
       "year_built": 2018,
       "availability": "Nach Vereinbarung",
       "floor": "2",
       "developer": null,
-      "marketer": "ImmoLEO GmbH - Maison Breithaupt",
+      "marketer": "Immoleo GmbH",
       "project_status": null,
       "minergie": true,
       "building_right": false,
@@ -5377,7 +5377,7 @@
       "drive_minutes_wohlen": null,
       "drive_minutes_othmarsingen": null,
       "ai_rating": 7.8,
-      "ai_summary": "4.5-Zimmer-Minergie-Attika, 118 m², CHF 885'000; Tiefgaragenplatz optional, Preis offen.",
+      "ai_summary": "Am 22.12.2026 über Direktinserat 4003706031 / Anbieterreferenz NBWE3 geprüft: Wiesengrundweg 13, 5524 Nesselnbach (Gemeinde Niederwil AG), 4.5 Zimmer, 118 m², 2. OG. Öffentliches Baujahr 2018; Renovation 2023 ist nicht das Baujahr. Wohnungspreis CHF 885'000, Bezug nach Vereinbarung. Parkplatzkosten geschätzt: CHF 90'000 insgesamt für 2 PP gemäss Nutzerannahme. Wohnung CHF 885'000 + CHF 90'000 = CHF 975'000 geschätzter Gesamtpreis. Parkplatzpreise, Zuordnung, Verfügbarkeit und Kaufpflicht sind öffentlich nicht geklärt; kein bestätigter Paketpreis.",
       "ai_recommendation_reason": "Erfüllt MaxMio: Wohnungspreis CHF 885'000, 4.5 Zimmer, bestätigtes Baujahr 2018. Verifizierte Fahrzeiten fehlen.",
       "advantages": [
         "118 m²",
@@ -5387,11 +5387,11 @@
         "Balkon und privater Gartensitzplatz"
       ],
       "disadvantages": [
-        "Preis des optionalen Tiefgaragenplatzes unbekannt",
-        "Verifizierte Fahrzeiten fehlen"
+        "Parkplatzkosten geschätzt: CHF 90'000 insgesamt für 2 PP gemäss Nutzerannahme. Wohnung CHF 885'000 + CHF 90'000 = CHF 975'000 geschätzter Gesamtpreis. Parkplatzpreise, Zuordnung, Verfügbarkeit und Kaufpflicht sind öffentlich nicht geklärt; kein bestätigter Paketpreis.",
+        "Keine verifizierten exakten Koordinaten oder Fahrzeiten; vorhandene Werte nicht überschrieben."
       ],
       "discovered_at": "2026-08-09 17:17:15.303+00",
-      "last_seen_at": "2026-10-02T07:16:54Z"
+      "last_seen_at": "2026-12-22T07:21:19Z"
     },
     {
       "entry_type": "listing",
@@ -10824,6 +10824,57 @@
       ],
       "discovered_at": "2026-12-18T07:33:14Z",
       "last_seen_at": "2026-12-18T07:33:14Z"
+    },
+    {
+      "external_id": "bohnacker_dielsdorf_b1",
+      "category": "homedeluxe",
+      "entry_type": "listing",
+      "source": "ImmoScout24 / Himmelrich Partner AG",
+      "source_listing_id": "4003686690",
+      "source_url": "https://www.immoscout24.ch/kaufen/4003686690",
+      "project_url": "https://www.bohnacker-dielsdorf.ch/",
+      "project_name": "Bohnacker Dielsdorf",
+      "title": "Bohnacker B1 – 4.5-Zimmer-Gartenwohnung",
+      "description": "Am 22.12.2026 geprüft: Bohnacker B1, Bohnackerstrasse 3, 8157 Dielsdorf, 4.5 Zimmer, 103 m² Nettowohnfläche, EG. Direkte Anbieteranzeige 4003686690 / Referenz B1 nennt Neubau und Baujahr 2029; die Projektseite nennt den Zeitraum 2026–2029. Garten 115 m² plus Sitzplätze; Projektliste nennt zusammen 151.5 m² Aussenfläche. Planpreis mit 2 separat angebotenen Garagenstellplätzen zu je CHF 50'000: CHF 1'300'000 + CHF 100'000 = CHF 1'400'000. Zwei Plätze werden für die Suche eingeplant; konkrete Zuordnung, Verfügbarkeit und Kaufpflicht sind offen. Kein bestätigter Paketpreis. Optional wird ein Tandem-Doppelparkplatz für CHF 65'000 angeboten; nicht zusätzlich eingerechnet. Ein zusätzlicher Kellerraum für CHF 37'500 ist ausdrücklich optional und nicht eingerechnet. Das Projekt sieht laufendes Energiecontracting vor; konkrete Jahreskosten der Einheit B1 sind nicht bestätigt.",
+      "ai_summary": "Am 22.12.2026 geprüft: Bohnacker B1, Bohnackerstrasse 3, 8157 Dielsdorf, 4.5 Zimmer, 103 m² Nettowohnfläche, EG. Direkte Anbieteranzeige 4003686690 / Referenz B1 nennt Neubau und Baujahr 2029; die Projektseite nennt den Zeitraum 2026–2029. Garten 115 m² plus Sitzplätze; Projektliste nennt zusammen 151.5 m² Aussenfläche. Planpreis mit 2 separat angebotenen Garagenstellplätzen zu je CHF 50'000: CHF 1'300'000 + CHF 100'000 = CHF 1'400'000. Zwei Plätze werden für die Suche eingeplant; konkrete Zuordnung, Verfügbarkeit und Kaufpflicht sind offen. Kein bestätigter Paketpreis. Optional wird ein Tandem-Doppelparkplatz für CHF 65'000 angeboten; nicht zusätzlich eingerechnet. Ein zusätzlicher Kellerraum für CHF 37'500 ist ausdrücklich optional und nicht eingerechnet. Das Projekt sieht laufendes Energiecontracting vor; konkrete Jahreskosten der Einheit B1 sind nicht bestätigt.",
+      "address": "Bohnackerstrasse 3",
+      "zip": "8157",
+      "city": "Dielsdorf",
+      "canton": "ZH",
+      "latitude": null,
+      "longitude": null,
+      "rooms": 4.5,
+      "living_area_m2": 103,
+      "purchase_price_chf": 1300000,
+      "mandatory_parking_price_chf": null,
+      "total_price_chf": 1400000,
+      "year_built": 2029,
+      "availability": "Neubau 2029; konkreter Bezug nach Vereinbarung",
+      "floor": "EG",
+      "developer": null,
+      "marketer": "Himmelrich Partner AG",
+      "project_status": "Im Verkauf; B1 auf Projektseite frei",
+      "minergie": null,
+      "building_right": false,
+      "drive_minutes_duebendorf": null,
+      "drive_minutes_wohlen": null,
+      "drive_minutes_othmarsingen": null,
+      "ai_rating": null,
+      "ai_recommendation_reason": "Planpreis erreicht die HomeDeluxe-Obergrenze exakt; keine Reserve für zusätzliche Pflichtkäufe. Parkplatzzuordnung und Vertragskosten vor Kauf prüfen.",
+      "advantages": [
+        "115 m² Garten plus zwei Sitzplätze",
+        "Zwei Nasszellen und Reduit mit Waschturm",
+        "Lift ab Einstellhalle",
+        "Erdsonden-Wärmepumpe, Freecooling und Photovoltaik laut Inserat"
+      ],
+      "disadvantages": [
+        "Planpreis mit 2 separat angebotenen Garagenstellplätzen zu je CHF 50'000: CHF 1'300'000 + CHF 100'000 = CHF 1'400'000. Zwei Plätze werden für die Suche eingeplant; konkrete Zuordnung, Verfügbarkeit und Kaufpflicht sind offen. Kein bestätigter Paketpreis. Optional wird ein Tandem-Doppelparkplatz für CHF 65'000 angeboten; nicht zusätzlich eingerechnet.",
+        "Planpreis exakt an der Obergrenze; zusätzliche Pflichtkäufe würden zum Ausschluss führen.",
+        "Laufendes Energiecontracting laut Projektmerkblatt; individuelle Kosten B1 offen.",
+        "Keine verifizierten exakten Koordinaten oder Fahrzeiten; Werte null."
+      ],
+      "discovered_at": "2026-12-22T07:21:19Z",
+      "last_seen_at": "2026-12-22T07:21:19Z"
     }
   ],
   "pipeline_projects": []
